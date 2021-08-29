@@ -1,3 +1,0 @@
-The vision of our product is to be able to connect with someone while keeping boundaries and not allowing them to access all of your information (like on social media). Our target customer is people who would like to retain a level of privacy. The customer problem we are targeting is that your current social media is a culmination of your whole life/who you are. Upon first meeting someone, you may not be ready to allow them to access all of that info (ex: where you grew up, your interests, your friends list). Social media has destroyed people’s control of boundaries. We need to give people back the autonomy to control what others know about them.
-
-
