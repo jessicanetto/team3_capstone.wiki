@@ -4,7 +4,7 @@
 | -----------          | ------------------------         |
 | /signup              | POST /signup                     |
 | /login               | GET /login                       |
-| /chat                | GET /chat                        |  
+|                      |                                  |  
 |                      |                                  |
 | /messages            | GET /messages                    |
 |                      | DELETE /messages/:messages_id    |
