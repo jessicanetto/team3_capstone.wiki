@@ -1,5 +1,5 @@
 # Backend Routes Table 
-
+(Waiting for more info on web sockets to complete the table)
 | HTTP Method | Controller  | Action      | URL                |
 | ----------- | ----------- | ----------- | -------------------|  
 | POST        | Users       | CREATE      | /users             |
