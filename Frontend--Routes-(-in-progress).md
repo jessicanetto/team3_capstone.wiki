@@ -1,5 +1,5 @@
 # Frontend Routes 
-
+(Waiting for more info on web sockets to complete the table)
 | FE Route             | Backend API                      |
 | -----------          | ------------------------         |
 | /signup              | POST /signup                     |
