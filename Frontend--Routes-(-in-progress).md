@@ -4,9 +4,9 @@
 | -----------    | ------------------------ |
 | /signup        | POST /users              |
 | /login         | GET /users               |
-| /cars/new      | POST /cars               |  
-| /cars          | GET /cars                |
-| /cars/:id      | GET /cars/:id            |
+| /profile       | Get /profile             |  
+| /chat          | GET /cars                |
+| /chat/:id      | GET /chat/:id            |
 |                | DELETE /cars/:id         |
 |                | POST /favorites/:car_id  |
 |                | DELETE /favorites/:car_id| 
