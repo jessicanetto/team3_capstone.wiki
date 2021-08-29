@@ -5,9 +5,10 @@
 | ----------- | ----------- | ----------- |
 | email       | VARCHAR(100)| unique      |
 | pw_hash     | TEXT        | not null    |
-| name        | VARCHAR(100)| not null    | 
+| username    | VARCHAR(100)| not null    | 
+| user id     | VARCHAR(100)| not null    |
 
-### cars 
+### connections 
 | Column Name | Datatype    | Constraints        |
 | ----------- | ----------- | -----------        |
 | make        | TEXT        | not null           |
