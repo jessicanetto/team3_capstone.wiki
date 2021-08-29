@@ -1,19 +1,15 @@
 # MVP Stories 
 
-1. A user should be able to create an account. 
+1. A user should be able to create an account with specific fields including:
+* Email
+* Create username
+* Password 
 2. A user should be able to login. 
-3. A user should be able to list their car for sale with specific fields including:
-* Year 
-* Make
-* Model
-* Color
-* Mileage 
-* VIN 
-* Doors 
-* Transmission
-* MPG
-* Images
-4. A user should be able to search through cars for sale with search parameters.
-5. A user should be able to favorite/unfavorite cars. 
-6. A user should be able see their favorited cars. 
-7. A user (seller) should be able to delete their car.
+3. A user should be able to see a list of conversations with specific fields including:
+* Name 
+4. A user should be able to get a QR code
+5. A user can see a list all the conversations
+6. A user can see the message history of a conversation
+7. A user can see the date and time they received message
+8. A user can end a conversation
+9. A user can click the app icon to display QR code
