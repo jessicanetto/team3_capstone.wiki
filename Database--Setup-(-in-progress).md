@@ -1,5 +1,5 @@
 # PSQL Database Schema 
-
+(Waiting for more info on web sockets to complete the table)
 ### users 
 | Column Name | Datatype    | Constraints |
 | ----------- | ----------- | ----------- |
