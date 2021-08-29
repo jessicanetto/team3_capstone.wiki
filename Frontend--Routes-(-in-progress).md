@@ -9,7 +9,7 @@
 | /messages            | GET /messages                    |
 |                      | DELETE /messages/:messages_id    |
 |                      | POST /messages/:messages_id      |
-|                      | DELETE /favorites/:car_id        | 
+|                      |                                  | 
 | /QR code             | GET /QRcode/:id                  |
 | /about_us            | GET /about_us                    | 
 |                      |                                  |
