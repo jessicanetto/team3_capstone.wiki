@@ -1,3 +1,6 @@
-Welcome to the Capstone-CarsApp wiki!
+# Team Members 
 
-In these Wiki pages you will find everything regarding our planning for the CarApp!
+[Jessica](https://github.com/jessicanetto) --- Dev Lead <br>
+[Poonam](https://github.com/PoonamDass) --- Dev Lead <br>
+[Carlos](https://github.com/myrasmith) --- Design Lead <br>
+[Coreen](https://github.com/Krafalski) --- Scrum Master <br>
