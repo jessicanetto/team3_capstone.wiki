@@ -1,7 +1,6 @@
 # MVP Stories 
 
 1. A user should be able to create an account with specific fields including:
-* Email
 * Create username
 * Password 
 2. A user should be able to login. 
