@@ -3,8 +3,7 @@
 | FE Route             | Backend API                      |
 | -----------          | ------------------------         |
 | /signup              | POST /signup                     |
-| /login               | GET /login                       |
-|                      |                                  |  
+| /login               | GET /login                       | 
 |                      |                                  |
 | /messages            | GET /messages                    |
 |                      | DELETE /messages/:messages_id    |
