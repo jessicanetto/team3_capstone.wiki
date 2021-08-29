@@ -10,6 +10,6 @@
 |                    | DELETE /cars/:id         |
 |                    | POST /favorites/:car_id  |
 |                    | DELETE /favorites/:car_id| 
-| /profiile/:id/edit | UPDATE /cars/:id     |
+| /profile/:id/edit | UPDATE /cars/:id         |
 | /favorites         | GET /favorites           | 
 |                    | DELETE /favorites/:car_id|
