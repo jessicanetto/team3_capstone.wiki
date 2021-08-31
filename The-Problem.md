@@ -1,1 +1,1 @@
-Social media has destroyed people’s control of boundaries. Even in exchanging a phone number, you cannot choose to "take back"  once you have given it out. 
+Social media has destroyed people’s control of boundaries. Even in exchanging a phone number, you cannot choose to "take back"  once you have given it out. You can be requested by "people you may know" who come across your profile on mainstream social media as well as friended by complete strangers. 
